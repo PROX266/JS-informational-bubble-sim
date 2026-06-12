@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Симулятор информационного пузыря</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Симулятор алгоритмов рекомендаций</h1>
+            <p>Статус: <span id="bubble-status">Формируется...</span></p>
+        </header>
+
+        <main>
+            <aside class="sidebar">
+                <h3>Ваш профиль (веса)</h3>
+                <ul id="profile-stats">
+                    </ul>
+                <div class="controls">
+                    <button id="btn-refresh" class="btn">Обновить ленту</button>
+                    <button id="btn-burst" class="btn btn-danger">💥 Лопнуть пузырь</button>
+                </div>
+            </aside>
+
+            <section class="feed" id="news-feed">
+                </section>
+        </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
